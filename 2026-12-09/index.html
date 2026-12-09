@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apuestas · 9 dic 2026</title>
+<meta name="claude:search" content="Día 9 de diciembre de 2026 en una web de apuestas por días: los partidos de ese día agrupados por campeonato, con su hora y un enlace a la guía de cada partido con cuotas de bet365 y apuestas prudente y soñadora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a day's fixture list, nothing more
+   IDEA the printed fixture list for one day: competition heading, then kick-off times hanging on the left
+   PICTURE the fixture list itself with large hanging times
+   COLOUR white ground, cobalt band, competition colour on its heading
+   TYPE Barlow Condensed 700 for times and titles + Inter for text
+   LAYOUT band with breadcrumb and date, then one block per competition; phone keeps the same single column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0e1f);--ink:light-dark(#0d1330,#e9ecf8);--mut:light-dark(#566080,#a3abc7);--line:light-dark(#e0e4ef,#252c48);--band:light-dark(#1b2bd6,#111b6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.05}
+a{color:inherit}
+.band{padding-block:clamp(24px,4vw,52px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:900px;margin:0 auto}
+.top{background:var(--band);color:#fff}
+.top a{color:#fff;font-weight:600}
+.crumb{display:flex;gap:6px 10px;flex-wrap:wrap;font-size:14px;margin:0 0 16px;color:#dfe4ff}
+.top h1{font-size:clamp(38px,5.5vw,56px);margin:0 0 8px}
+.top p{margin:0;color:#dfe4ff}
+.comp h2{font-size:34px;margin:0 0 4px;border-left:8px solid var(--c);padding-left:12px}
+.comp .go{display:inline-block;margin:6px 0 14px;font-weight:600}
+.fx{display:grid;grid-template-columns:80px minmax(0,1fr);gap:0 16px;padding:10px 0;border-top:1px solid var(--line);text-decoration:none;align-items:baseline}
+.fx:last-child{border-bottom:1px solid var(--line)}
+.fx:hover .t,.fx:focus-visible .t{text-decoration:underline}
+.fx .h{font-size:28px;color:var(--c)}
+.fx .t{font-weight:600;font-size:17px}
+.note{color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<header class="top band"><div class="wrap">
+<nav class="crumb" aria-label="Ruta"><a href="../">Apuestas por días</a><span>›</span><span>9 dic 2026</span></nav>
+<h1>Miércoles 9 de diciembre de 2026</h1>
+<p>1 campeonato · 9 partidos. Horas de España.</p>
+</div></header>
+
+<main class="band"><div class="wrap">
+<section class="comp" style="--c:#1b2bd6">
+<h2>Champions League · jornada 6</h2>
+<a class="go" href="champions/">Ver las 18 apuestas y todos los datos →</a>
+<div id="fx"></div>
+</section>
+<p class="note">Solo mayores de 18. Juego responsable: <a href="https://www.jugarbien.es">jugarbien.es</a></p>
+</div></main>
+<script>
+{
+const F=[['18:45','Real Betis – Como','betis-como'],['18:45','Slovan Bratislava – Shakhtar Donetsk','slovan-shakhtar'],['21:00','Arsenal – Real Madrid','arsenal-real-madrid'],['21:00','Borussia Dortmund – Inter','dortmund-inter'],['21:00','LASK – Fenerbahçe','lask-fenerbahce'],['21:00','Liverpool – Porto','liverpool-porto'],['21:00','PSV – Atlético de Madrid','psv-atletico'],['21:00','Lens – Bodø/Glimt','lens-bodo'],['21:00','Stuttgart – Lille','stuttgart-lille']];
+document.getElementById('fx').innerHTML=F.map(([h,t,id])=>`<a class="fx" href="champions/#${id}"><span class="num h">${h}</span><span class="t">${t}</span></a>`).join('');
+}
+</script>
+</body>
+</html>
