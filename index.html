@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Champions hoy: apuestas</title>
+<meta name="claude:search" content="Guía de apuestas para los 9 partidos de Champions League del miércoles 9 de diciembre de 2026, con cuotas de bet365. Para cada partido propone una apuesta prudente y una soñadora explicadas con datos de equipos y jugadores, e incluye un glosario sencillo, estadísticas de jugadores, bajas, forma y clasificación. Parecido a una hoja de forma de casa de apuestas o un programa de partido.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, but explained for a beginner: plain words, every figure sourced
+   IDEA the betting-shop coupon: one line per fixture with two boxes to tick, the safe one and the long shot
+   PICTURE the coupon board: 9 fixtures, each with a cobalt "prudente" ticket and a coral "soñadora" ticket showing odds and chance
+   COLOUR white ground, cobalt field (header, prudente), coral (soñadora, warnings), sky blue for away side
+   TYPE Barlow Condensed 700 for odds and titles + Inter for text
+   LAYOUT laptop: cobalt band with finding, coupon board full width, glossary strip, then one sheet per match; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0e1f);--ink:light-dark(#0d1330,#e9ecf8);--mut:light-dark(#566080,#a3abc7);--line:light-dark(#e0e4ef,#252c48);--soft:light-dark(#f3f5fb,#121833);--home:light-dark(#1b2bd6,#6b7cff);--away:light-dark(#0f9bd8,#46c3f7);--draw:light-dark(#c5cbdb,#4b5374);--hot:light-dark(#d8391f,#ff7a5c);--hotsoft:light-dark(#fff1ed,#2a1512);--band:light-dark(#1b2bd6,#111b6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.05}
+a{color:inherit}
+.band{padding-block:clamp(24px,4vw,52px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+.note{color:var(--mut);font-size:13px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--band);color:#fff}
+.top h1{font-size:clamp(34px,5vw,52px);margin:0 0 10px;max-width:24ch;text-wrap:balance}
+.top p{margin:0;max-width:70ch;color:#dfe4ff}
+.top .warn{margin-top:14px;font-size:14px}
+.top a{color:#fff}
+</style>
+<header class="top band"><div class="wrap">
+<h1>Champions hoy: una apuesta prudente y una soñadora por partido</h1>
+<p>Los 9 partidos del miércoles 9 de diciembre de 2026 (jornada 6), con cuotas de bet365 publicadas por comparadores y cada apuesta explicada con datos reales de equipos y jugadores. Horas de España.</p>
+<p class="warn">Prudente no significa segura: una apuesta a cuota 1,25 falla 1 de cada 5 veces. Solo mayores de 18. Las cuotas cambian: compruébalas en bet365 antes de apostar. Ayuda: <a href="https://www.jugarbien.es">jugarbien.es</a></p>
+</div></header>
+
+<style>
+.coupon h2,.gl h2{font-size:clamp(28px,3.4vw,36px);margin:0 0 6px}
+.crow{display:grid;grid-template-columns:58px minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:10px 16px;align-items:stretch;padding:14px 0;border-top:1px solid var(--line)}
+.crow:last-of-type{border-bottom:1px solid var(--line)}
+.crow .kt{font-size:24px;padding-top:6px}
+.mt a{font-weight:700;text-decoration:none;font-size:17px}
+.mt a:hover{text-decoration:underline}
+.bar{display:flex;height:22px;border-radius:3px;overflow:hidden;font-size:12px;font-weight:700;margin-top:8px}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;white-space:nowrap}
+.bar .h{background:var(--home);color:#fff}.bar .d{background:var(--draw);color:var(--ink)}.bar .a{background:var(--away);color:#06263a}
+.tk{border-radius:6px;padding:10px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center}
+.tk.s{background:var(--home);color:#fff}
+.tk.d{background:var(--hotsoft);border:2px solid var(--hot)}
+.tk .lab{font-size:12px;font-weight:700;grid-column:1/-1;opacity:.9}
+.tk.d .lab{color:var(--hot)}
+.tk .m{font-weight:600;line-height:1.3}
+.tk .c{font-size:30px;grid-row:2/4;grid-column:2;text-align:right}
+.tk .p{font-size:13px;opacity:.9}
+@media(max-width:760px){.crow{grid-template-columns:48px minmax(0,1fr)}.crow .tk{grid-column:1/-1}.crow .kt{font-size:20px}}
+.combo{margin:16px 0 0;padding:12px 14px;border-left:4px solid var(--hot);background:var(--soft);font-size:15px}
+</style>
+<section class="band coupon" id="cupon"><div class="wrap">
+<h2>Las 18 apuestas de un vistazo</h2>
+<p class="note">Azul = prudente (sale muchas veces, paga poco). Coral = soñadora (sale pocas veces, paga mucho). El porcentaje es la probabilidad que da la propia cuota (1 ÷ cuota). Toca un partido para ver por qué.</p>
+<div id="board"></div>
+<p class="combo" id="combo"></p>
+</div></section>
+
+<style>
+.gl{background:var(--soft)}
+.gg{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:12px 28px;margin-top:12px}
+.gg div{font-size:15px}
+.gg b{display:block;font-size:16px}
+</style>
+<section class="band gl"><div class="wrap">
+<h2>Cómo leer esto en un minuto</h2>
+<div class="gg">
+<div><b>Cuota</b>Lo que multiplica tu dinero. Cuota 1,50 y apuestas 10 €: cobras 15 € (ganas 5 €).</div>
+<div><b>Probabilidad</b>1 ÷ cuota. Cuota 1,50 ≈ 67 %: falla 1 de cada 3 veces. Cuota 10 ≈ 10 %: sale 1 de cada 10.</div>
+<div><b>1 · X · 2</b>1 gana el de casa, X empate, 2 gana el de fuera.</div>
+<div><b>Doble oportunidad (1X, X2)</b>Ganas con dos de los tres resultados. Ej.: X2 = empate o gana el de fuera.</div>
+<div><b>Empate no válido</b>Si empatan, te devuelven lo apostado.</div>
+<div><b>Ambos marcan</b>Los dos equipos meten al menos un gol cada uno.</div>
+<div><b>Más / menos de 2,5 goles</b>Más: 3 goles o más en total. Menos: 2 o menos. Igual con 1,5 (2 o más) y 3,5 (4 o más).</div>
+<div><b>Resultado exacto</b>Aciertas el marcador final justo. Paga mucho porque casi nunca sale.</div>
+<div><b>Gana a cero</b>Gana sin encajar ningún gol.</div>
+<div><b>Tiro a puerta</b>Un disparo que va entre los palos: lo para el portero o es gol.</div>
+<div><b>Margen de la casa</b>bet365 se queda un 4–7 % escondido en las cuotas: por eso a la larga la casa gana.</div>
+<div><b>Fuentes de las cuotas</b>KO kickoff.co.uk · SQ Squawka · ST Sportytrader · WC Wincomparator · SZ statz.ai · MF Mr Fixit. Todas citan precios de bet365.</div>
+</div>
+</div></section>
+
+<style>
+.sheet{border-top:6px solid var(--band)}
+.sheet:nth-of-type(even){background:var(--soft)}
+.sh-head{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}
+.sh-head .num{font-size:clamp(38px,5vw,52px);color:var(--home)}
+.sh-head h2{font-size:clamp(30px,4vw,44px);margin:0}
+.sh-head h2 em{font-style:normal;color:var(--mut);font-weight:600;font-size:.7em}
+.sh-head p{margin:2px 0 0;color:var(--mut);font-size:14px}
+.sum{font-size:17px;max-width:75ch;margin:14px 0 18px}
+.picks{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.pk{border-radius:8px;padding:16px 18px}
+.pk.s{border:2px solid var(--home)}
+.pk.d{border:2px solid var(--hot);background:var(--hotsoft)}
+.pk .lab{font-weight:700;font-size:14px}
+.pk.s .lab{color:var(--home)}.pk.d .lab{color:var(--hot)}
+.pk h3{font-size:26px;margin:4px 0 2px}
+.pk .odd{display:flex;gap:16px;flex-wrap:wrap;align-items:baseline;margin:4px 0 8px}
+.pk .odd .num{font-size:40px}
+.pk .odd span{font-size:14px;color:var(--mut)}
+.pk ul{margin:6px 0 0;padding-left:18px;font-size:15px}
+.pk li{margin-bottom:4px}
+.pk .risk{margin:8px 0 0;font-size:14px}
+.pl{margin-top:14px;padding:12px 16px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font-size:15px}
+.pl b.num{font-size:22px;color:var(--home)}
+.ojo{color:var(--hot);margin:12px 0 0;font-size:15px}
+details{margin-top:18px;border-top:1px solid var(--line);padding-top:10px}
+summary{cursor:pointer;font-weight:700;font-size:16px;min-height:44px;display:flex;align-items:center}
+summary:focus-visible{outline:2px solid var(--home);outline-offset:2px}
+.dg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:10px}
+.dg h4{font-size:15px;margin:14px 0 6px}
+.dg p,.dg li{font-size:15px}
+.dg ul{margin:0;padding-left:18px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:6px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{font-weight:600;color:var(--mut);font-size:13px}
+td:first-child,th:first-child{text-align:left;white-space:normal}
+td{font-variant-numeric:tabular-nums}
+.chips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.c{border-radius:4px;padding:4px 2px 5px;text-align:center;font-size:12px;line-height:1.25}
+.c b{display:block;font-size:15px}
+.c.W{background:var(--home);color:#fff}.c.D{background:var(--draw);color:var(--ink)}.c.L{background:var(--hot);color:#fff}
+.kv{display:grid;grid-template-columns:auto auto;gap:2px 12px;margin:8px 0 0;font-size:14px}
+.kv dt{color:var(--mut)}.kv dd{margin:0;text-align:right;white-space:nowrap}
+.tag{display:inline-block;font-size:11px;font-weight:600;color:var(--home);text-decoration:none;border:1px solid currentColor;border-radius:3px;padding:0 4px;margin-left:4px;vertical-align:1px}
+.src{margin:14px 0 0;font-size:13px;color:var(--mut)}
+.back{font-size:14px;margin-top:10px;display:inline-block}
+@media(max-width:760px){.picks,.dg{grid-template-columns:minmax(0,1fr)}table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+<main id="sheets"></main>
+
+<style>
+.std h2{font-size:clamp(28px,3.4vw,36px);margin:0 0 6px}
+.std tr.today td{font-weight:700}
+.std tr.today td.t::after{content:" · hoy";color:var(--home);font-weight:600}
+.z1 td:first-child{box-shadow:inset 4px 0 var(--home)}
+.z2 td:first-child{box-shadow:inset 4px 0 var(--away)}
+</style>
+<section class="band std" id="clasificacion"><div class="wrap">
+<h2>Clasificación antes de los partidos de hoy</h2>
+<p class="note">Tras los partidos del martes 8 de diciembre (los equipos de hoy llevan 5 partidos). Raya azul oscuro: puestos 1–8, pasan a octavos. Raya azul claro: 9–24, juegan una eliminatoria previa. 25–36: eliminados. Fuente: <a href="https://sportsmole.co.uk/football/champions-league/results">Sports Mole</a>.</p>
+<div class="scroll"><table id="table"></table></div>
+</div></section>
+
+<style>
+.foot{background:var(--band);color:#e7eaff}
+.foot h2{font-size:28px;margin:0 0 8px;color:#fff}
+.foot a{color:#fff}
+.foot p{max-width:80ch;font-size:15px}
+.foot ul{padding-left:18px;margin:0;columns:2 22em;font-size:14px}
+.foot li{margin-bottom:4px;break-inside:avoid}
+</style>
+<footer class="band foot"><div class="wrap">
+<h2>Cómo se han elegido las apuestas</h2>
+<p>Prudente: el mercado de bet365 con más probabilidad (65–90 %) que además apoyan los datos del partido. Soñadora: una cuota alta (×4 a ×12) que tiene detrás un dato concreto o la predicción de varias webs. No son consejos seguros ni de un experto: son una forma ordenada de leer los datos. Las cuotas vienen de comparadores que citan bet365 y algunas tienen días (se indica cuando se sabe); las de bet365 en directo pueden ser distintas. Las estadísticas de equipo salen de los resultados oficiales de la UEFA; las de jugadores, de kickoff.co.uk y Squawka. Las alineaciones oficiales salen una hora antes de cada partido: antes de apostar a un jugador, comprueba que es titular.</p>
+<h2>Fuentes</h2>
+<ul>
+<li><a href="https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/">UEFA: datos clave de la jornada 6</a></li>
+<li><a href="https://es.uefa.com/uefachampionsleague/news/02a8-21770946e8fd-0a24e3a0d63e-1000--partidos-y-resultados-por-equipos-de-la-fase-liga-de-la-c/">UEFA: resultados por equipo 2026/27</a></li>
+<li><a href="https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-luis-suarez-moves-level-with-ky/">UEFA: goleadores y asistentes</a></li>
+<li><a href="https://sportsmole.co.uk/football/champions-league/results">Sports Mole: clasificación</a></li>
+<li>Por partido: kickoff.co.uk, Squawka, Sportytrader, Wincomparator, statz.ai, Mr Fixit, The Stats Zone, ToffeeWeb, The Football Faithful, Football365, Bulinews, Flashscore (enlaces en cada ficha)</li>
+</ul>
+<p>Solo mayores de 18. Apuesta solo lo que puedas perder sin que te afecte. Si deja de ser divertido, para. Ayuda: <a href="https://www.jugarbien.es">jugarbien.es</a></p>
+</div></footer>
+
+<script>
+{
+const G={UEFA:'https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/','UEFA goles':'https://www.uefa.com/uefachampionsleague/news/02a9-218f8e669a0a-debba167a199-1000--champions-league-top-scorer-luis-suarez-moves-level-with-ky/'};
+const KO='https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/';
+const SQ='https://www.squawka.com/en/news/';
+const M=[
+{id:'betis-como',t:'18:45',h:'Real Betis',a:'Como',v:'Estadio de La Cartuja, Sevilla',o:[2.63,3.75,2.45],os:'ST',kd:'precios KO guardados el 26 nov',
+sum:'Dos equipos que siempre marcan: el Betis y el Como han marcado en sus 5 partidos de esta Champions, y el Como marcó primero en los 5. Las casas ven al Como un poco favorito.',
+safe:{m:'Ambos marcan: sí',c:1.44,s:'SQ',why:['El Betis ha marcado en sus 5 partidos de Champions y el Como también.','El Como ha encajado en 4 de sus 5 partidos.','El Betis viene de ganar 5-6 en el campo del Atlético (6 dic).'],risk:'Falla si uno de los dos se queda a cero, como el Como en su 1-0 al AEK.'},
+dream:{m:'Resultado exacto Betis 1-2 Como',c:9.5,s:'KO',why:['El Como ha ganado 4 de 5 y siempre se adelanta primero.','La previa de Squawka pronostica justo 1-2.','Douvikas, co-máximo goleador del torneo (6), juega en el Como.'],risk:'Un marcador exacto sale pocas veces aunque se acierte quién gana.'},
+pl:{n:'Douvikas (Como)',c:null,why:'6 goles y 7 tiros a puerta en 5 partidos; marcó en los 4 primeros. No he encontrado su cuota de bet365 a «marca»: búscala en la web.'},
+b:[['1 · Gana el Betis',2.63,'ST'],['X · Empate',3.75,'ST'],['2 · Gana el Como',2.45,'ST'],['Ambos marcan: sí',1.44,'SQ'],['Ambos marcan: no',2.50,'KO'],['Más de 2,5 goles',1.57,'KO'],['Menos de 2,5 goles',2.38,'KO'],['Más de 3,5 goles',2.38,'KO'],['Doble oportunidad 1X',1.57,'KO'],['Doble oportunidad X2',1.44,'KO'],['Empate no válido: Betis',2.00,'KO'],['Empate no válido: Como',1.73,'KO'],['Gana el Como y ambos marcan',4.00,'KO'],['Gana el Betis y ambos marcan',4.33,'KO'],['Como gana a cero',5.00,'KO'],['Resultado 1-1',7.50,'KO'],['Resultado 1-2',9.50,'KO'],['Resultado 2-1',10.00,'KO']],
+ph:[['Cucho Hernández',3,'–','–'],['Isco',2,2,'–'],['Bartra',2,'–','–'],['Ezzalzouli',1,1,6]],pa:[['Douvikas',6,'–',7],['Nico Paz',3,5,8],['Baturina',2,2,'–']],pn:'Datos parciales: kickoff.co.uk solo muestra los jugadores destacados de estos dos equipos.',
+hr:[['Lille','F',3,2],['Porto','C',3,2],['Feyenoord','C',1,0],['Dortmund','F',1,2],['Slovan','F',2,0]],ar:[['Leipzig','C',4,1],['Feyenoord','F',2,3],['Man. United','C',4,1],['Lens','F',9,1],['AEK','C',1,0]],
+bh:{out:'Bellerín, Lo Celso',dud:'',s:'TSZ'},ba:{out:'Kean, Milla',dud:'',s:'TSZ'},
+xh:'Álvaro Valles; Ángel Ortiz, Diego Llorente, Natan, Fran García; Fornals, Marc Roca; Antony, Isco, Ezzalzouli; Parrott',xa:'Butez; Yan Couto, Ramón, Kempf, Valle; Da Cunha, Perrone; Diao, Nico Paz, Baturina; Douvikas',
+f:[['Primer duelo oficial y primer partido del Como contra un equipo español.','UEFA'],['El Betis está invicto en sus 5 partidos UEFA en casa contra italianos (3 V, 2 E).','UEFA'],['El 1-9 del Como en Lens es la mayor goleada a domicilio de la historia de la Champions.','UEFA goles'],['Cucho Hernández marcó 3 goles en sus 2 primeros partidos de Champions.','UEFA']],
+pk:[['The Stats Zone','ambos marcan; ligera ventaja del Como'],['The Football Faithful','ambos marcan; 2-2'],['Squawka','gana el Como 1-2'],['statz.ai','1-1'],['Sportytrader','gana el Betis'],['SoccerNews','Betis doble oportunidad']],
+ojo:['Squawka dice que no hay bajas nuevas y pone a Milla de titular; The Stats Zone lo da como lesionado.'],
+L:{KO:KO+'real-betis-vs-como-calcio/',SQ:SQ+'real-betis-vs-como-bet-builder-tips-09-12-2026/',ST:'https://www.sportytrader.com/en/betting-tips/betis-como-calcio-392673/',TSZ:'https://www.thestatszone.com/real-betis-vs-como-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-249022',TFF:'https://thefootballfaithful.com/real-betis-vs-como-prediction-odds-09-12-2026/'}},
+
+{id:'slovan-shakhtar',t:'18:45',h:'Slovan Bratislava',a:'Shakhtar Donetsk',v:'Tehelné pole, Bratislava',o:[4.10,3.90,1.75],os:'KO',kd:'precios KO guardados el 26 nov; Wincomparator confirma el 4,10 del Slovan en diciembre',
+sum:'El Slovan es el peor equipo del torneo: 0 puntos, 1 gol a favor y 19 en contra. El Shakhtar es favorito claro, pero lleva 3 partidos de Champions sin marcar.',
+safe:{m:'Doble oportunidad X2 (empate o gana el Shakhtar)',c:1.22,s:'KO',why:['El Slovan ha perdido sus 5 partidos de esta Champions.','Ha perdido sus 6 partidos de Champions en casa de su historia.','Solo ha marcado 1 gol en 5 partidos.'],risk:'Solo falla si gana el Slovan, que aún no ha sumado un punto.'},
+dream:{m:'Resultado exacto Slovan 0-2 Shakhtar',c:10,s:'KO',why:['El Slovan no marcó en 4 de sus 5 partidos.','Ha encajado 2 goles o más en los 5.','ToffeeWeb y Prensafútbol pronostican justo 0-2.'],risk:'El Shakhtar no marca desde hace 3 partidos de Champions (0-1, 0-1, 0-1).'},
+pl:null,
+b:[['1 · Gana el Slovan',4.10,'KO'],['X · Empate',3.90,'KO'],['2 · Gana el Shakhtar',1.75,'KO'],['Doble oportunidad X2',1.22,'KO'],['Empate no válido: Shakhtar',1.33,'KO'],['Ambos marcan: sí',1.57,'KO'],['Ambos marcan: no',2.25,'KO'],['Más de 1,5 goles',1.17,'KO'],['Más de 2,5 goles',1.57,'KO'],['Menos de 2,5 goles',2.38,'KO'],['Shakhtar hándicap −1 (gana por 2+)',2.63,'SQ'],['Shakhtar gana a cero',3.50,'KO'],['Shakhtar gana al descanso y al final',2.75,'KO'],['Resultado 1-1',8.00,'KO'],['Resultado 0-1',9.50,'KO'],['Resultado 0-2',10.00,'KO']],
+ph:[['Camara',3,1,2],['Šporar (baja)',2,'–',5],['Yirajang (baja)',2,'–','–'],['Čerepkai',1,'–',3],['C. Martínez',1,1,1],['Barseghyan','–',1,4],['Sandro Cruz','–',3,'–']],pa:[['Mendoza Barrios',2,'–',2],['Vinicius Tobias',1,'–',1],['Pedrinho',1,'–',2],['Severino Silva','–',2,1]],pn:'Las cifras del Slovan incluyen la fase previa (hasta 11 partidos).',
+hr:[['PSG','F',1,6],['Stuttgart','C',0,3],['Roma','F',0,4],['LASK','F',0,4],['Betis','C',0,2]],ar:[['PSV','F',1,1],['AEK','C',3,1],['Inter','F',0,1],['Sporting','C',0,1],['Fenerbahçe','C',0,1]],
+bh:{out:'Mustafić, Šporar, Yirajang',dud:'Wimmer',s:'TSZ'},ba:{out:'Kauã Elias',dud:'',s:'TSZ'},
+xh:'Takáč; Blackman, Bajrić, Marković, Sandro Cruz; Martínez, Pokorný, Ibrahim; Barseghyan, Čerepkai, Marcelli',xa:'Riznyk; Vinicius Tobias, Bondar, Matviyenko, Pedro Henrique; Ocheretko, Nazaryna, Marlon Gomes; Alisson Santana, Traoré, Newertton',
+f:[['Ha habido gol en la primera parte en los 13 partidos de Champions del Slovan: si bet365 ofrece «gol en la 1.ª parte», el dato lo apoya.','UEFA'],['El Slovan iba perdiendo al descanso en 5 de sus 6 partidos de Champions en casa.','UEFA'],['El Shakhtar solo ha ganado 1 de sus últimos 11 partidos de Champions fuera (3 E, 7 D).','UEFA'],['Primer duelo entre ambos clubes.','UEFA']],
+pk:[['ToffeeWeb','gana el Shakhtar; 0-2'],['The Football Faithful','gana el Shakhtar; 0-1'],['Football Whispers','0-1; menos de 2,5 y ambos marcan: no'],['The Stats Zone','Shakhtar empate no válido'],['Foresportia (modelo)','favorito el Slovan (43 %), al revés que las casas']],
+ojo:['Squawka propone «Kauã Elias tira a puerta», pero The Stats Zone lo da como lesionado: no apuestes a ese jugador sin ver la alineación.'],
+L:{KO:KO+'s-bratislava-vs-shakhtar/',SQ:SQ+'slovan-bratislava-vs-shakhtar-bet-builder-tips-09-12-2026/',WC:'https://www.wincomparator.com/predictions/slovan-bratislava-shakhtar-donetsk-8786690/',TSZ:'https://www.thestatszone.com/slovan-bratislava-vs-shakhtar-donetsk-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-249026'}},
+
+{id:'arsenal-real-madrid',t:'21:00',h:'Arsenal',a:'Real Madrid',v:'Emirates Stadium, Londres',o:[2.20,4.00,2.80],os:'MF',kd:'1X2 de bet365 a las 11:15 del 7 dic; otros mercados de KO sin fecha',
+sum:'El partido grande de la noche. El Madrid lo ha ganado todo (5 de 5) y el Arsenal lleva 20 partidos de Champions sin perder. La gran duda: Mbappé, con molestias en el muslo.',
+safe:{m:'Más de 1,5 goles (2 o más en total)',c:1.22,s:'KO',why:['Los 5 partidos del Madrid en esta Champions tuvieron 3 goles o más (2-1, 3-4, 4-1, 2-3, 5-1).','4 de los 5 del Arsenal tuvieron 2 o más.','El Madrid ha encajado en los 5.'],risk:'Falla con 0-0, 1-0 o 0-1. Si quieres más cuota, «ambos marcan» paga 1,62.'},
+dream:{m:'Gana el Real Madrid y ambos marcan',c:5,s:'KO',why:['El Madrid ha ganado sus 5 partidos y en los 5 marcaron los dos equipos.','El Madrid no ha empatado ninguno de sus últimos 35 partidos de Champions.','El Arsenal ha marcado en sus 5 partidos de esta Champions.'],risk:'El Arsenal no pierde en Champions desde hace 20 partidos y Mbappé es duda.'},
+pl:{n:'Mbappé marca',c:2.00,s:'SQ',why:'6 goles, 16 tiros a puerta y ha marcado en los 5 partidos. Ojo: tiene molestias en el muslo; mira si es titular.'},
+b:[['1 · Gana el Arsenal',2.20,'MF'],['X · Empate',4.00,'MF'],['2 · Gana el Madrid',2.80,'MF'],['Gana el Arsenal (más reciente)',2.15,'SQ'],['Mbappé marca',2.00,'SQ'],['Doble oportunidad 1X',1.40,'KO'],['Doble oportunidad X2',1.62,'KO'],['Empate no válido: Arsenal',1.67,'KO'],['Empate no válido: Madrid',2.10,'KO'],['Ambos marcan: sí',1.62,'KO'],['Ambos marcan: no',2.20,'KO'],['Más de 1,5 goles',1.22,'KO'],['Más de 2,5 goles',1.73,'KO'],['Menos de 2,5 goles',2.10,'KO'],['Gana el Arsenal y ambos marcan',4.00,'KO'],['Empate y ambos marcan',4.50,'KO'],['Gana el Madrid y ambos marcan',5.00,'KO'],['Arsenal gana a cero',4.33,'KO'],['Resultado 1-1',7.00,'KO'],['Resultado 2-1',9.00,'KO'],['Resultado 1-2',11.00,'KO']],
+ph:[['Gyökeres',2,2,3],['Eze',2,'–','–'],['Madueke',1,2,'–'],['Ødegaard',1,1,'–'],['Rice',1,'–','–']],pa:[['Mbappé',6,2,16],['Valverde',3,'–','–'],['Bellingham',2,2,'–'],['Arda Güler',1,5,'–'],['Brahim Díaz','–',4,'–']],pn:'Mbappé: 28 tiros en 447 minutos (Squawka). Gyökeres: 9 tiros, 3 a puerta (Squawka).',
+hr:[['Napoli','F',1,0],['Lille','C',3,0],['Bayern','F',2,2],['Slavia','F',2,1],['Dortmund','C',1,1]],ar:[['Inter','C',2,1],['Roma','F',4,3],['Leipzig','C',4,1],['AEK','F',3,2],['PSV','C',5,1]],
+bh:{out:'Saka (cuádriceps), Zubimendi (isquiotibiales). Ødegaard juega pese a estar enfermo.',dud:'',s:'F365'},ba:{out:'Rodrygo (rodilla), Asencio (pierna), Konaté (gemelo)',dud:'Mbappé (muslo). Tchouaméni sí juega: su sanción es solo de LaLiga.',s:'F365'},
+xh:'Raya; Timber, Konsa, Gabriel, Calafiori; Lewis-Skelly, Rice; Madueke, Ødegaard, Eze; Havertz',xa:'Courtois; Valverde, Rüdiger, Huijsen, Cucurella; Tchouaméni, Camavinga; Arda Güler, Bellingham, Vinícius Jr.; Mbappé',
+f:[['4 cruces UEFA previos, todos eliminatorias: el Arsenal ganó 3 y empató 1.','UEFA'],['Arteta está invicto en 9 partidos de Champions contra equipos españoles (8 V, 1 E).','UEFA'],['El Arsenal viene de empatar sus últimos partidos, el último 1-1 en el campo del Tottenham.','F365'],['Con 1 gol, Mbappé iguala los 77 de Messi antes de cumplir 28 años; con 2, lo supera.','UEFA']],
+pk:[['Football365','empate'],['The Stats Zone','Arsenal empate no válido'],['Squawka','gana el Arsenal 2-1'],['The Football Faithful','1-1'],['Sportytrader','empate y ambos marcan']],
+ojo:['The Stats Zone pone a Konaté como duda (no baja) y a Mbappé de titular pese a la duda.'],
+L:{KO:KO+'arsenal-vs-real-madrid/',SQ:SQ+'arsenal-vs-real-madrid-bet-builder-tips-09-12-2026/',MF:'https://footballgroundguide.com/mrfixitstips/football/previews/arsenal-vs-real-madrid-prediction-betting-tips.html',F365:'https://www.football365.com/match-preview/arsenal-vs-real-madrid-prediction-heavyweight-showdown-can-break-incredible-draw-stat',TSZ:'https://www.thestatszone.com/arsenal-vs-real-madrid-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-249061'}},
+
+{id:'dortmund-inter',t:'21:00',h:'Borussia Dortmund',a:'Inter',v:'Signal Iduna Park, Dortmund',o:[2.55,3.50,2.55],os:'KO',kd:'precios KO guardados el 26 nov; Wincomparator confirma 2,55 y «ambos marcan» 1,40 en diciembre',
+sum:'El partido más igualado de la noche: bet365 da la misma cuota a los dos. El Inter llega con 3 victorias seguidas sin encajar; el Dortmund casi nunca pierde en casa.',
+safe:{m:'Más de 1,5 goles (2 o más en total)',c:1.13,s:'KO',why:['Ninguno de los 27 partidos del Inter contra equipos alemanes en Champions acabó 0-0.','4 de los 5 partidos de cada equipo en esta Champions tuvieron 2 goles o más.'],risk:'Paga muy poco: 10 € solo dan 1,30 € de beneficio. Falla con 0-0, 1-0 o 0-1.'},
+dream:{m:'Resultado exacto 1-1',c:7.5,s:'KO',why:['Es el partido más parejo de la noche (cuotas iguales).','El 1-1 es el resultado exacto que bet365 paga menos, o sea, el que ve más probable.','ToffeeWeb pronostica 1-1.'],risk:'Un empate exacto sale pocas veces; el Inter ha dejado su portería a cero en sus 3 últimos partidos.'},
+pl:{n:'Guirassy marca',c:2.20,s:'SQ',why:'4 goles y 7 tiros a puerta en 5 partidos de Champions; vuelve a estar en forma.'},
+b:[['1 · Gana el Dortmund',2.55,'KO'],['X · Empate',3.50,'KO'],['2 · Gana el Inter',2.55,'KO'],['Doble oportunidad 1X',1.50,'KO'],['Doble oportunidad X2',1.50,'KO'],['Doble oportunidad 12 (no hay empate)',1.29,'KO'],['Empate no válido (cualquiera)',1.83,'KO'],['Ambos marcan: sí',1.40,'WC'],['Ambos marcan: no',2.75,'KO'],['Más de 1,5 goles',1.13,'KO'],['Más de 2,5 goles',1.44,'KO'],['Menos de 2,5 goles',2.75,'KO'],['Más de 3,5 goles',2.10,'KO'],['Gana el Dortmund y ambos marcan',3.75,'SQ'],['Gana el Inter y ambos marcan',4.00,'KO'],['Empate y ambos marcan',4.00,'KO'],['Guirassy marca',2.20,'SQ'],['Dortmund saca más córners',1.91,'SQ'],['Resultado 1-1',7.50,'KO'],['Resultado 2-2',10.00,'KO'],['Resultado 2-1 (cualquiera de los dos)',11.00,'KO']],
+ph:[['Guirassy',4,'–',7],['Fábio Silva',1,2,7],['Bellingham','–',1,'–']],pa:[['Lautaro Martínez',3,1,7],['Carlos Augusto (lesionado o duda)',2,'–','–'],['Bisseck',1,'–','–'],['Thuram','–','–',4]],pn:'Datos parciales de kickoff.co.uk (jugadores destacados).',
+hr:[['Villarreal','C',3,2],['Bodø/Glimt','F',0,1],['Sabah','F',2,1],['Betis','C',2,1],['Arsenal','F',1,1]],ar:[['Real Madrid','F',1,2],['Brujas','C',3,4],['Shakhtar','C',1,0],['Feyenoord','F',3,0],['Stuttgart','C',2,0]],
+bh:{out:'Emre Can y Konstantelias (cruzado), Lerma, Inácio, Reggiani',dud:'Karetsas, Svensson; Anton y Ryerson (enfermos) podrían volver',s:'BLN'},ba:{out:'Çalhanoğlu, Bastoni',dud:'Bisseck (tobillo), Carlos Augusto (gemelo)',s:'BLN'},
+xh:'Kobel; Gadou, Mané, Schlotterbeck; Ryerson, Veerman, Nmecha, Bensebaini; Bellingham, Sabitzer; Guirassy',xa:'J. Martínez; Bisseck, Akanji, Stones; Sučić; Spence, Barella, Zieliński, Dimarco; Lautaro, Esposito',
+f:[['7 duelos UEFA: Inter 4 V, Dortmund 2 V, 1 E. El Inter ganó 0-2 en Dortmund la temporada pasada.','UEFA'],['El Dortmund solo ha perdido 1 de sus últimos 11 partidos de Champions en casa: aquel 0-2 con el Inter.','UEFA'],['El Dortmund es líder de la Bundesliga; el Inter empató 4-4 con el Frosinone tras ir 0-3.','BLN'],['Con 2 goles, Lautaro sería el primer jugador del Inter con 30 en Champions.','UEFA']],
+pk:[['The Stats Zone','doble oportunidad Inter o empate'],['ToffeeWeb','1-1; ambos marcan'],['The Football Faithful','1-2'],['Squawka','gana el Dortmund 2-1']],
+ojo:['The Stats Zone, publicado después, da como baja también a Anton, Beier, Kaba, Karetsas y Svensson, y a Carlos Augusto en el Inter.'],
+L:{KO:KO+'borussia-dortmund-vs-inter-milan/',SQ:SQ+'dortmund-vs-inter-bet-builder-tips-09-12-2026/',WC:'https://www.wincomparator.com/predictions/borussia-dortmund-inter-milan-8786692/',BLN:'https://bulinews.com/news/40434/',TSZ:'https://www.thestatszone.com/borussia-dortmund-vs-inter-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-249033'}},
+
+{id:'lask-fenerbahce',t:'21:00',h:'LASK',a:'Fenerbahçe',v:'Raiffeisen Arena, Linz',o:[2.90,3.90,2.25],os:'KO',kd:'precios KO sin fecha',
+sum:'Partido parejo con un ligero favorito visitante. Los dos marcan y encajan mucho: los 5 partidos del LASK suman 20 goles.',
+safe:{m:'Más de 1,5 goles (2 o más en total)',c:1.14,s:'KO',why:['7 de los 10 partidos de Champions de estos dos equipos tuvieron 2 goles o más.','El Fenerbahçe ha marcado en 11 de sus últimos 12 partidos UEFA.','Los partidos del LASK suman 20 goles en 5 jornadas.'],risk:'Paga poco y falla con 0-0, 1-0 o 0-1, como 3 partidos de estos equipos.'},
+dream:{m:'Resultado exacto LASK 1-2 Fenerbahçe',c:9.5,s:'KO',why:['ToffeeWeb y The Playoffs pronostican justo 1-2.','El Fenerbahçe casi siempre marca y viene de ganar fuera (0-1 al Shakhtar).','Greenwood lleva 4 goles y 3 asistencias en Europa.'],risk:'El LASK solo ha perdido 3 de sus últimos 18 partidos UEFA en casa.'},
+pl:{n:'Greenwood: 1 tiro a puerta o más',c:1.17,s:'SQ',why:'11 tiros a puerta en 11 partidos europeos esta temporada (contando la previa).'},
+b:[['1 · Gana el LASK',2.90,'KO'],['X · Empate',3.90,'KO'],['2 · Gana el Fenerbahçe',2.25,'KO'],['Doble oportunidad 1X',1.62,'KO'],['Doble oportunidad X2',1.40,'KO'],['Empate no válido: Fenerbahçe',1.67,'KO'],['Empate no válido: LASK',2.10,'KO'],['Ambos marcan: sí',1.40,'KO'],['Ambos marcan: no',2.75,'KO'],['Más de 1,5 goles',1.14,'KO'],['Más de 2,5 goles',1.44,'KO'],['Menos de 2,5 goles',2.75,'KO'],['Más de 3,5 goles',2.10,'KO'],['Gana el Fenerbahçe y ambos marcan',3.40,'KO'],['Gana el LASK y ambos marcan',4.33,'KO'],['Fenerbahçe gana a cero',5.50,'KO'],['Greenwood: 1+ tiro a puerta',1.17,'SQ'],['Resultado 1-1',8.00,'KO'],['Resultado 1-2',9.50,'KO'],['Resultado 2-1',11.00,'KO']],
+ph:[['Adeniran',3,1,7],['Ademi',3,1,3],['Jørgensen',2,1,2],['Kalajdžić',1,'–',4],['Dibango','–',3,'–']],pa:[['Greenwood',4,3,11],['Muriqi',3,'–',9],['Archie Brown',3,1,5],['Kerem Aktürkoğlu','–',2,8],['Oğuz Aydın',1,'–',4]],pn:'Las cifras de los dos equipos incluyen la fase previa (hasta 11 partidos).',
+hr:[['AEK','F',0,1],['Liverpool','C',3,6],['Sporting','F',3,2],['Slovan','C',4,0],['Bodø/Glimt','F',0,1]],ar:[['Roma','C',1,1],['Aston Villa','F',0,6],['Slavia','C',2,2],['Liverpool','C',3,2],['Shakhtar','F',1,0]],
+bh:{out:'Andrade',dud:'Jungwirth (portero)',s:'TSZ'},ba:{out:'Asensio',dud:'',s:'TSZ'},
+xh:'Jungwirth; Mbuyamba, Tornich, Freckleton; Jørgensen, Bogarde, Ljubičić, Horvath, Dibango; Kalajdžić, Adeniran',xa:'Ederson; Nelson Semedo, Škriniar, Oppong, Brown; İsmail Yüksek, Kanté; Oğuz Aydın, Greenwood, Kerem Aktürkoğlu; Muriqi',
+f:[['Primer duelo oficial; primer partido de Champions entre un austriaco y un turco desde 2000/01.','UEFA'],['Muriqi marcó en sus 2 últimos partidos de Champions.','UEFA'],['El Fenerbahçe solo ha ganado 1 de sus últimos 13 partidos fuera en la competición.','TSZ'],['El Fenerbahçe ganó 2-1 un amistoso entre ambos en julio.','TPO']],
+pk:[['The Stats Zone','más de 2,5 goles'],['ToffeeWeb','gana el Fenerbahçe; 1-2'],['The Football Faithful','Fenerbahçe empate no válido'],['Squawka','partido con goles en las dos porterías'],['BetMines','más de 2,5 (61 %)']],
+ojo:[],
+L:{KO:KO+'lask-linz-vs-fenerbahce/',SQ:SQ+'lask-vs-fenerbahce-bet-builder-tips-09-12-2026/',TSZ:'https://www.thestatszone.com/lask-vs-fenerbahce-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-249039',TPO:'https://theplayoffs.news/en/lask-vs-fenerbahce-prediction-champions-league/'}},
+
+{id:'liverpool-porto',t:'21:00',h:'Liverpool',a:'Porto',v:'Anfield, Liverpool',o:[1.50,4.50,6.00],os:'ST',kd:'precios KO sin fecha',
+sum:'El favorito más claro de la noche. El Liverpool casi siempre gana en Anfield en Champions, aunque llega tocado: perdió 3-0 con el Chelsea y tiene bajas.',
+safe:{m:'Gana el Liverpool',c:1.50,s:'ST',why:['Ha ganado 16 de sus últimos 17 partidos de fase de grupos o liga en casa.','Nunca ha perdido contra el Porto (7 V, 3 E).','El Porto, fuera contra equipos ingleses: 1 victoria en 25 partidos.'],risk:'Viene de perder 3-0 en Chelsea y no tendrá a Gravenberch, Ekitike ni Bradley.'},
+dream:{m:'Resultado exacto Liverpool 3-1',c:11,s:'KO',why:['El Liverpool lleva 17 goles en 5 partidos, su mejor marca.','7 de los últimos 8 partidos del Porto fuera tuvieron más de 2,5 goles.','La previa de Squawka pronostica justo 3-1.'],risk:'bet365 ve más probables el 2-1 y el 2-0 (8,50 cada uno) que el 3-1.'},
+pl:{n:'Wirtz marca',c:2.88,s:'SQ',why:'2 goles, 1 asistencia y 5 tiros a puerta en 5 partidos. Mac Allister y Barcola llevan 3 goles cada uno.'},
+b:[['1 · Gana el Liverpool',1.50,'ST'],['X · Empate',4.50,'ST'],['2 · Gana el Porto',6.00,'ST'],['Doble oportunidad 1X',1.14,'KO'],['Empate no válido: Liverpool',1.20,'KO'],['Ambos marcan: sí',1.67,'KO'],['Ambos marcan: no',2.10,'KO'],['Más de 2,5 goles',1.53,'KO'],['Menos de 2,5 goles',2.50,'KO'],['Más de 3,5 goles',2.30,'KO'],['Liverpool gana a cero',2.75,'KO'],['Gana el Liverpool y ambos marcan',2.88,'KO'],['Liverpool gana al descanso y al final',2.25,'KO'],['Wirtz marca',2.88,'SQ'],['Resultado 2-1',8.50,'KO'],['Resultado 2-0',8.50,'KO'],['Resultado 1-1',8.50,'KO'],['Resultado 3-1',11.00,'KO']],
+ph:[['Mac Allister',3,'–',4],['Barcola',3,'–',7],['Wirtz',2,1,5],['Araújo',2,1,2],['Tsimikas','–',3,'–'],['Ngumoha','–',3,'–']],pa:[['Gabri Veiga',2,1,3],['Samu Aghehowa',2,'–',4],['Kiwior',1,'–',1],['Bednarek',1,'–',1],['Pepê','–',1,'–']],pn:'',
+hr:[['Atlético','C',2,1],['LASK','F',6,3],['Villarreal','C',4,3],['Fenerbahçe','F',2,3],['Brujas','F',3,0]],ar:[['Man. City','C',0,2],['Betis','F',2,3],['PSV','C',0,1],['Napoli','C',4,1],['Feyenoord','F',1,0]],
+bh:{out:'Bradley, Ekitike, Gravenberch, Leoni',dud:'Frimpong (enfermo), Gakpo',s:'TSZ'},ba:{out:'Giménez',dud:'',s:'TSZ'},
+xh:'Alisson; Araujo, Jacquet, Van Dijk, Kerkez; Mac Allister, Szoboszlai; Muñoz, Wirtz, Ngumoha; Isak',xa:'Diogo Costa; Alberto Costa, Kiwior, Bednarek, Sanusi; Froholdt, Rosario, Gabri Veiga; Pepê, André Silva, Sainz',
+f:[['En 5 de los últimos 7 partidos de fase liga del Liverpool en casa marcaron los dos.','FS'],['Ninguno de los últimos 19 partidos de fase de grupos o liga del Porto acabó en empate.','FS'],['10 duelos UEFA: Liverpool 7 V, 3 E, ninguna derrota.','UEFA'],['El Porto llega con 2 victorias seguidas en Champions (4-1 al Napoli, 0-1 en Feyenoord).','calc']],
+pk:[['ToffeeWeb','gana el Liverpool 2-1'],['The Football Faithful','2-1'],['Squawka','3-1'],['The Stats Zone','gana el Liverpool por un par de goles'],['tips.gg','más de 2,5 y ambos marcan']],
+ojo:['Flashscore dice que Frimpong, Gravenberch y Gakpo son duda; The Stats Zone ya da a Gravenberch como baja.'],
+L:{KO:KO+'liverpool-vs-porto/',SQ:SQ+'liverpool-vs-porto-bet-builder-tips-09-12-2026/',ST:'https://www.sportytrader.com/en/betting-tips/liverpool-porto-392520/',FS:'https://www.flashscoreusa.com/game/soccer/fc-porto-S2NmScGp/liverpool-lId4TMwf/?mid=dpzlSWEc',TSZ:'https://www.thestatszone.com/liverpool-vs-fc-porto-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-249049'}},
+
+{id:'psv-atletico',t:'21:00',h:'PSV',a:'Atlético de Madrid',v:'Philips Stadion, Eindhoven',o:[3.40,4.00,1.95],os:'SZ',kd:'1X2 de bet365 del 7 dic (statz.ai); otros mercados de KO sin fecha',
+sum:'El Atlético es favorito y el PSV nunca le ha ganado. Pero el Atlético gana poco fuera de casa en Champions: solo 1 de sus últimos 7.',
+safe:{m:'Doble oportunidad X2 (empate o gana el Atlético)',c:1.25,s:'KO',why:['El PSV nunca ha ganado al Atlético: 5 victorias rojiblancas y 2 empates en 7 duelos.','El PSV ha ganado solo 3 de 19 partidos de Champions contra equipos españoles.','El Atlético está invicto en 9 partidos de Champions contra equipos neerlandeses.'],risk:'Falla si gana el PSV, que ha marcado en 4 de sus 5 partidos.'},
+dream:{m:'Atlético gana a cero',c:4,s:'KO',why:['Sus 2 victorias en esta Champions fueron 2-0 y 2-0.','El PSV solo ha marcado 4 goles en 5 partidos y se quedó a cero en Leipzig.','4 de los 5 partidos del Atlético tuvieron 2 goles o menos.'],risk:'El Atlético aún no ha ganado fuera en esta Champions y perdió 5-6 con el Betis el domingo.'},
+pl:{n:'Julián Álvarez: 1 tiro a puerta o más',c:1.29,s:'SQ',why:'6 tiros a puerta y 2 goles en 5 partidos: el jugador más directo del Atlético.'},
+b:[['1 · Gana el PSV',3.40,'SZ'],['X · Empate',4.00,'SZ'],['2 · Gana el Atlético',1.95,'SZ'],['Doble oportunidad X2',1.25,'KO'],['Doble oportunidad 1X',1.91,'KO'],['Empate no válido: Atlético',1.36,'KO'],['Ambos marcan: sí',1.44,'WC'],['Ambos marcan: no',2.63,'KO'],['Más de 2,5 goles',1.44,'KO'],['Menos de 2,5 goles',2.75,'KO'],['Más de 3,5 goles',2.10,'KO'],['Gana el Atlético y ambos marcan',3.00,'KO'],['Atlético gana a cero',4.00,'KO'],['Álvarez: 1+ tiro a puerta',1.29,'SQ'],['Resultado 1-1',8.00,'KO'],['Resultado 1-2',9.00,'KO'],['Resultado 0-2',12.00,'KO']],
+ph:[['Dest',1,'–',6],['Perišić',1,'–',2],['Sano',1,'–',2],['Til',1,'–',2],['Obispo','–',1,'–']],pa:[['Julián Álvarez',2,1,6],['Llorente',1,'–',2],['Barrios',1,'–',2],['Grimaldo','–',1,2],['Álex Baena','–',1,2]],pn:'',
+hr:[['Shakhtar','C',1,1],['Leipzig','F',0,1],['Porto','F',1,0],['Brujas','C',1,2],['Real Madrid','F',1,5]],ar:[['Liverpool','F',1,2],['Man. United','C',2,0],['Stuttgart','F',1,1],['Bayern','C',0,2],['Viking','C',2,0]],
+bh:{out:'Mauro Júnior, Mijnans, Ouaissa',dud:'',s:'TSZ'},ba:{out:'Lookman, Romero, Sørloth',dud:'',s:'TSZ'},
+xh:'Kovář; Dest, Geertruida, Obispo, Kostić; Sano, Til, Wanner; Perišić, Pepi, Van Bommel',xa:'Oblak; Llorente, Le Normand, Hancko, Grimaldo; Simeone, Barrios, Koke, Cardoso, Álex Baena; Julián Álvarez',
+f:[['La temporada pasada el Atlético ganó 2-3 en Eindhoven.','UEFA'],['Las casas esperan goles (más de 2,5 a 1,44), pero 4 de los 5 partidos del Atlético en esta Champions tuvieron 2 o menos.','calc'],['Hancko se enfrentó al PSV 10 veces con el Feyenoord y ganó 2.','UEFA']],
+pk:[['The Stats Zone','gana el Atlético y ambos marcan'],['The Football Faithful','1-2'],['Squawka','gana el Atlético 1-2'],['statz.ai','1-1'],['kickoff.co.uk','más de 2,5']],
+ojo:['Khel Now y ToffeeWeb suman 6 bajas en el PSV (también Pléa, Schouten y Nagalo); Squawka dice que no hay lesionados.'],
+L:{KO:KO+'psv-vs-atletico-madrid/',SQ:SQ+'psv-vs-atletico-madrid-bet-builder-tips-09-12-2026/',SZ:'https://statz.ai/news/19873743-psv-vs-atletico-predictions-betting-tips',WC:'https://www.wincomparator.com/predictions/psv-eindhoven-atletico-madrid-8786695/',TSZ:'https://www.thestatszone.com/psv-vs-atletico-madrid-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-249053'}},
+
+{id:'lens-bodo',t:'21:00',h:'Lens',a:'Bodø/Glimt',v:'Stade Bollaert-Delelis, Lens',o:[2.45,3.90,2.55],os:'KO',kd:'precios KO sin fecha',
+sum:'Casi un 50/50. El Lens tiene una de las peores defensas (19 goles encajados) y el Bodø encaja siempre fuera de casa: todo apunta a goles.',
+safe:{m:'Más de 2,5 goles (3 o más en total)',c:1.44,s:'KO',why:['4 de los 5 partidos del Lens en esta Champions tuvieron 3 goles o más.','Los últimos 8 partidos del Bodø fuera en competición UEFA tuvieron 3 goles o más.','El Bodø ha encajado en sus últimos 18 partidos UEFA fuera.'],risk:'Es la prudente con más riesgo de hoy (≈ 69 %): un 1-1 o un 2-0 la tumban.'},
+dream:{m:'Gana el Bodø y ambos marcan',c:4,s:'KO',why:['El Lens ha perdido sus 4 últimos partidos de Champions y ha encajado en los 5.','The Football Faithful pronostica 1-2.','El modelo de Squawka da al Bodø un 70 % (el mercado, un 33 %).'],risk:'El Bodø nunca ha ganado a un equipo francés en competición UEFA.'},
+pl:{n:'Thauvin marca',c:2.50,s:'SQ',why:'7 tiros a puerta en 5 partidos, el que más del Lens (1 gol, 1 asistencia).'},
+b:[['1 · Gana el Lens',2.45,'KO'],['X · Empate',3.90,'KO'],['2 · Gana el Bodø',2.55,'KO'],['Doble oportunidad 1X',1.50,'KO'],['Doble oportunidad X2',1.53,'KO'],['Empate no válido (cualquiera)',1.83,'KO'],['Ambos marcan: sí',1.40,'KO'],['Ambos marcan: no',2.75,'KO'],['Más de 1,5 goles',1.14,'KO'],['Más de 2,5 goles',1.44,'KO'],['Menos de 2,5 goles',2.75,'KO'],['Más de 3,5 goles',2.10,'KO'],['Gana el Lens y ambos marcan',3.40,'SQ'],['Gana el Bodø y ambos marcan',4.00,'KO'],['Empate y ambos marcan',4.33,'KO'],['Thauvin marca',2.50,'SQ'],['Resultado 1-1',8.00,'KO'],['Resultado 1-2',10.00,'KO'],['Resultado 2-1',10.00,'KO'],['Resultado 2-2',11.00,'KO']],
+ph:[['Thauvin',1,1,7],['Udol',1,'–',3],['Sima',1,'–',1],['Mesloub Soares','–',1,'–']],pa:[['Hauge',2,3,3],['Fet',2,2,4],['Blomberg',2,'–',3],['Berg',1,2,7],['Auklend',1,2,5]],pn:'Las cifras del Bodø incluyen la fase previa (9 partidos).',
+hr:[['Slavia','F',3,2],['Sporting','C',0,2],['Brujas','F',0,3],['Como','C',1,9],['Leipzig','F',1,3]],ar:[['Bayern','F',0,5],['Dortmund','C',1,0],['Napoli','F',3,4],['Lille','C',0,0],['LASK','C',1,0]],
+bh:{out:'Edouard',dud:'',s:'TSZ'},ba:{out:'Evjen, Mikkelsen',dud:'Kitolano',s:'TSZ'},
+xh:'Risser; Ganiou, Baidoo, Todibo; Abdulhamid, Haidara, Cuisance, Udol; Mesloub Soares, Sima; Thauvin',xa:'Haikin; Sjøvold, Gundersen, Bjørtuft, Bjørkan; Auklend, Berg, Brunstad Fet; Blomberg, Helmersen, Hauge',
+f:[['El Bodø dejó su portería a cero en 3 de sus 4 últimos partidos de Champions, todos en casa.','UEFA'],['El Lens tiene nuevo entrenador, Didier Digard, y perdió 0-1 con el Le Havre el 5 dic.','TSZ'],['Patrick Berg (Bodø) jugó en el Lens en 2022.','UEFA']],
+pk:[['The Stats Zone','ambos marcan'],['The Football Faithful','1-2'],['Squawka','gana el Lens 2-1'],['ToffeeWeb','Bodø empate no válido'],['statz.ai','1-1']],
+ojo:[],
+L:{KO:KO+'lens-vs-bodo-glimt/',SQ:SQ+'lens-vs-bodo-glimt-bet-builder-tips-09-12-2026/',TSZ:'https://www.thestatszone.com/lens-vs-bodo-glimt-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-249045'}},
+
+{id:'stuttgart-lille',t:'21:00',h:'Stuttgart',a:'Lille',v:'MHPArena, Stuttgart',o:[1.80,4.10,3.90],os:'ST',kd:'los precios KO son de cuando el Stuttgart pagaba 2,00; con el 1,80 actual, 1X y el resto habrán bajado algo',
+sum:'El Stuttgart es favorito y no pierde en casa en Europa, pero siempre le marcan en casa. El Lille viene de ganar 2-1 al Bayern.',
+safe:{m:'Doble oportunidad 1X (gana el Stuttgart o empate)',c:1.33,s:'KO',why:['El Stuttgart está invicto en sus 6 últimos partidos UEFA de fase liga en casa (5 V, 1 E).','El Lille solo ha ganado 1 de sus 5 partidos en esta Champions.'],risk:'El Lille solo ha perdido 1 de sus últimos 6 partidos UEFA contra equipos alemanes.'},
+dream:{m:'Resultado exacto Stuttgart 2-1',c:9,s:'KO',why:['El Stuttgart no pierde en casa, pero ha encajado en sus 14 últimos partidos de Champions allí.','ToffeeWeb y The Football Faithful pronostican justo 2-1.'],risk:'El Stuttgart ha perdido sus 2 últimos partidos de Champions sin marcar.'},
+pl:{n:'Demirović: 1 tiro a puerta o más',c:1.33,s:'SQ',why:'4 goles con 4 tiros a puerta en 5 partidos (hat-trick en la jornada 1).'},
+b:[['1 · Gana el Stuttgart',1.80,'ST'],['X · Empate',4.10,'ST'],['2 · Gana el Lille',3.90,'ST'],['Doble oportunidad 1X',1.33,'KO'],['Empate no válido: Stuttgart',1.50,'KO'],['Ambos marcan: sí',1.44,'KO'],['Ambos marcan: no',2.63,'KO'],['Más de 2,5 goles',1.50,'KO'],['Menos de 2,5 goles',2.63,'KO'],['Gana el Stuttgart y ambos marcan',3.25,'KO'],['Stuttgart gana a cero',4.50,'KO'],['Demirović: 1+ tiro a puerta',1.33,'SQ'],['Resultado 1-1',8.00,'KO'],['Resultado 2-1',9.00,'KO'],['Resultado 1-0',12.00,'KO']],
+ph:[['Demirović',4,'–',4],['Undav',1,2,4],['Leweling',1,'–',2],['Stiller','–',2,1]],pa:[['Ueda',2,'–',3],['Alexsandro',1,1,1],['Haraldsson','–',1,'–'],['E. Mbappé','–',1,1]],pn:'',
+hr:[['Viking','C',3,1],['Slovan','F',3,0],['Atlético','C',1,1],['Galatasaray','F',0,2],['Inter','F',0,2]],ar:[['Betis','C',2,3],['Arsenal','F',0,3],['Galatasaray','C',2,4],['Bodø/Glimt','F',0,0],['Bayern','C',2,1]],
+bh:{out:'Chabot, Spalt',dud:'Jeltsch, Mittelstädt',s:'TSZ'},ba:{out:'Nianzou, Tiago Santos',dud:'',s:'TSZ'},
+xh:'Seimen; Vagnoman, Jaquez, Hendriks, Assignon; Stiller, Promel; Leweling, El Khannouss, Führich; Demirović',xa:'Berke Özer; Goffi, Ngoy, Alexsandro, Verdonk; Mukau, Bentaleb, André; E. Mbappé, Ueda, Haraldsson',
+f:[['Único precedente: la final de la Intertoto de 2002, que ganó el Stuttgart.','UEFA'],['El Lille empató 1-1 con el Auxerre el 5 dic.','TFF'],['Giroud (Lille) jugaría su partido 70 de Champions.','UEFA']],
+pk:[['The Stats Zone','gana el Stuttgart y ambos marcan'],['The Football Faithful','2-1'],['ToffeeWeb','gana el Stuttgart'],['Squawka','gana el Stuttgart sin encajar'],['statz.ai','1-1']],
+ojo:['Squawka pone en su once a Chabot y Spalt, que The Stats Zone da como lesionados.'],
+L:{KO:KO+'stuttgart-vs-lille/',SQ:SQ+'stuttgart-vs-lille-bet-builder-tips-09-12-2026/',ST:'https://www.sportytrader.com/en/betting-tips/stuttgart-lille-osc-392478/',TSZ:'https://www.thestatszone.com/stuttgart-vs-lille-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-249057',TFF:'https://thefootballfaithful.com/vfb-stuttgart-vs-losc-lille-prediction-odds-09-12-2026/'}}
+];
+const T=[[1,'Barcelona',6,5,0,1,20,8,15],[2,'Real Madrid',5,5,0,0,18,8,15],[3,'Paris Saint-Germain',6,4,2,0,23,8,14],[4,'Como',5,4,0,1,20,6,12],[5,'Liverpool',5,4,0,1,17,10,12],[6,'Real Betis',5,4,0,1,10,6,12],[7,'Arsenal',5,3,2,0,9,4,11],[8,'Sporting CP',6,3,2,1,10,6,11],[9,'Aston Villa',6,3,1,2,13,8,10],[10,'Manchester City',6,3,1,2,15,11,10],[11,'Borussia Dortmund',5,3,1,1,8,6,10],[12,'Galatasaray',6,3,1,2,12,12,10],[13,'Inter',5,3,0,2,10,6,9],[14,'Club Brugge',6,3,0,3,12,12,9],[15,'Villarreal',6,3,0,3,13,16,9],[16,'Bayern Múnich',6,2,2,2,16,12,8],[17,'Manchester United',6,2,2,2,11,11,8],[18,'Fenerbahçe',5,2,2,1,7,11,8],[19,'Stuttgart',5,2,1,2,7,6,7],[20,'Atlético de Madrid',5,2,1,2,6,5,7],[21,'Viking',6,2,1,3,12,14,7],[22,'Napoli',6,2,1,3,10,14,7],[23,'RB Leipzig',6,2,1,3,9,13,7],[24,'Bodø/Glimt',5,2,1,2,5,9,7],[25,'Roma',6,1,3,2,12,10,6],[26,'LASK',5,2,0,3,10,10,6],[27,'Porto',5,2,0,3,7,7,6],[28,'Shakhtar Donetsk',5,1,1,3,4,5,4],[29,'Slavia Praga',6,1,1,4,10,13,4],[30,'Lille',5,1,1,3,6,11,4],[31,'PSV',5,1,1,3,4,9,4],[32,'AEK Atenas',6,1,1,4,8,15,4],[33,'Feyenoord',6,1,0,5,6,15,3],[34,'Sabah',6,1,0,5,7,18,3],[35,'Lens',5,1,0,4,5,19,3],[36,'Slovan Bratislava',5,0,0,5,1,19,0]];
+const SN={KO:'kickoff.co.uk',SQ:'Squawka',ST:'Sportytrader',WC:'Wincomparator',SZ:'statz.ai',MF:'Mr Fixit',TSZ:'The Stats Zone',TFF:'The Football Faithful',F365:'Football365',BLN:'Bulinews',FS:'Flashscore',TPO:'The Playoffs'};
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])).replace(/ %/g,'&nbsp;%');
+const n2=x=>x.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2});
+const pc=x=>Math.round(x*100)+' %';
+const row=n=>T.find(r=>r[1]===n);
+const pos=n=>{const r=row(n);return r?`${r[0]}.º, ${r[8]} pts`:''};
+const tag=(s,L)=>{if(s==='calc')return '<span class="tag" title="Calculado con los resultados oficiales de la UEFA">cálculo UEFA</span>';const u=L[s]||G[s];return u?`<a class="tag" href="${u}">${esc(SN[s]||s)}</a>`:`<span class="tag">${esc(SN[s]||s)}</span>`};
+function prob(o){const s=1/o[0]+1/o[1]+1/o[2];return{h:1/o[0]/s,d:1/o[1]/s,a:1/o[2]/s,mg:s-1}}
+function rec(r){const k={w:0,d:0,l:0,gf:0,ga:0,bt:0,ov:0,cs:0,fs:0};r.forEach(([,,f,a])=>{k.gf+=f;k.ga+=a;f>a?k.w++:f===a?k.d++:k.l++;if(f&&a)k.bt++;if(f+a>2)k.ov++;if(!a)k.cs++;if(!f)k.fs++});return k}
+const bar=p=>{const seg=(c,v)=>`<i class="${c}" style="width:${(v*100).toFixed(1)}%">${pc(v)}</i>`;return `<div class="bar" aria-label="Local ${pc(p.h)}, empate ${pc(p.d)}, visitante ${pc(p.a)}">${seg('h',p.h)}${seg('d',p.d)}${seg('a',p.a)}</div>`};
+M.forEach(x=>{x.P=prob(x.o)});
+
+/* coupon board */
+const tk=(k,cls,lab)=>`<div class="tk ${cls}"><span class="lab">${lab}</span><span class="m">${esc(k.m)}</span><b class="num c">${n2(k.c)}</b><span class="p">≈ ${pc(1/k.c)} · 10 € → ${n2(10*k.c)} €</span></div>`;
+document.getElementById('board').innerHTML=M.map(x=>`<div class="crow"><span class="kt num">${x.t}</span><div class="mt"><a href="#${x.id}">${esc(x.h)} – ${esc(x.a)}</a>${bar(x.P)}</div>${tk(x.safe,'s','Prudente')}${tk(x.dream,'d','Soñadora')}</div>`).join('');
+const pAll=M.reduce((p,x)=>p/x.safe.c,1),cAll=M.reduce((p,x)=>p*x.safe.c,1);
+document.getElementById('combo').innerHTML=`<b>Ojo con juntarlas:</b> si metes las 9 prudentes en una sola combinada, la cuota sube a unos ${n2(cAll)}, pero solo aciertas las 9 alrededor de ${pc(pAll)} de las veces (≈ 1 de cada ${Math.round(1/pAll)}). Cada partido que añades multiplica el riesgo. La barra de cada partido es lo que espera bet365: local, empate, visitante.`;
+
+/* sheets */
+function teamBlock(name,res,home,b,xi,pl,L){const k=rec(res);const v=rec(res.filter(r=>r[1]===(home?'C':'F')));
+const chips=res.map(([o,vn,f,a])=>{const c=f>a?'W':f===a?'D':'L';return `<span class="c ${c}" title="${esc(o)} (${vn==='C'?'en casa':'fuera'})"><b>${f>a?'V':f===a?'E':'D'}</b>${f}-${a}<br>${esc(o.slice(0,8))}</span>`}).join('');
+const pt=pl.length?`<div class="scroll"><table><thead><tr><th>Jugador</th><th>Goles</th><th>Asist.</th><th>Tiros a puerta</th></tr></thead><tbody>${pl.map(p=>`<tr><td>${esc(p[0])}</td><td>${p[1]}</td><td>${p[2]}</td><td>${p[3]}</td></tr>`).join('')}</tbody></table></div>`:'';
+return `<div><h4>${esc(name)}: sus 5 partidos de esta Champions</h4><div class="chips">${chips}</div>
+<dl class="kv"><dt>Balance</dt><dd>${k.w} V · ${k.d} E · ${k.l} D</dd><dt>Goles a favor / en contra</dt><dd>${k.gf} / ${k.ga}</dd><dt>${home?'En casa':'Fuera'}</dt><dd>${v.w} V · ${v.d} E · ${v.l} D</dd><dt>Marcaron los dos</dt><dd>${k.bt} de 5</dd><dt>3 goles o más</dt><dd>${k.ov} de 5</dd><dt>No encajó</dt><dd>${k.cs} de 5</dd><dt>No marcó</dt><dd>${k.fs} de 5</dd></dl>
+<h4>Jugadores (Champions) ${tag('KO',L)}</h4>${pt}
+<h4>Bajas ${tag(b.s,L)}</h4><p>${esc(b.out||'Ninguna publicada')}${b.dud?`. Dudas: ${esc(b.dud)}`:''}</p>
+<h4>Once probable ${tag('TSZ',L)}</h4><p class="note">${esc(xi)}</p></div>`}
+function pickCard(k,cls,lab,L){return `<div class="pk ${cls}"><span class="lab">${lab}</span><h3>${esc(k.m)}</h3><div class="odd"><b class="num">${n2(k.c)}</b><span>≈ ${pc(1/k.c)} de que salga · 10 € → cobras ${n2(10*k.c)} € ${tag(k.s,L)}</span></div><b>Por qué:</b><ul>${k.why.map(w=>`<li>${esc(w)}</li>`).join('')}</ul><p class="risk"><b>Riesgo:</b> ${esc(k.risk)}</p></div>`}
+document.getElementById('sheets').innerHTML=M.map(x=>{const L=x.L;
+return `<section class="sheet band" id="${x.id}"><div class="wrap">
+<div class="sh-head"><span class="num">${x.t}</span><div><h2>${esc(x.h)} <em>vs</em> ${esc(x.a)}</h2><p>${esc(x.v)} · ${esc(x.h)} ${pos(x.h)} · ${esc(x.a)} ${pos(x.a)}</p></div></div>
+${bar(x.P)}<p class="note">bet365: ${esc(x.h)} ${n2(x.o[0])} · empate ${n2(x.o[1])} · ${esc(x.a)} ${n2(x.o[2])} ${tag(x.os,L)}. Margen de la casa ≈ ${(x.P.mg*100).toFixed(1).replace('.',',')} %.</p>
+<p class="sum">${esc(x.sum)}</p>
+<div class="picks">${pickCard(x.safe,'s','Apuesta prudente',L)}${pickCard(x.dream,'d','Apuesta soñadora',L)}</div>
+${x.pl?`<div class="pl"><b>Jugador a seguir: ${esc(x.pl.n)}</b>${x.pl.c?` · bet365 <b class="num">${n2(x.pl.c)}</b> (≈ ${pc(1/x.pl.c)}) ${tag(x.pl.s,L)}`:''}<br>${esc(x.pl.why)}</div>`:''}
+${x.ojo.map(t=>`<p class="ojo"><b>Ojo:</b> ${esc(t)}</p>`).join('')}
+<details><summary>Ver todos los datos: cuotas, forma, jugadores, bajas</summary>
+<div class="dg"><div><h4>Cuotas de bet365 encontradas</h4><p class="note">${esc(x.kd)}.</p><div class="scroll"><table><thead><tr><th>Mercado</th><th>Cuota</th><th>≈ Prob.</th><th>Fuente</th></tr></thead><tbody>${x.b.map(r=>`<tr><td>${esc(r[0])}</td><td>${n2(r[1])}</td><td>${pc(1/r[1])}</td><td>${tag(r[2],L)}</td></tr>`).join('')}</tbody></table></div></div>
+<div><h4>Datos clave</h4><ul>${x.f.map(([t,s])=>`<li>${esc(t)}${tag(s,L)}</li>`).join('')}</ul><h4>Qué pronostican otras webs</h4><ul>${x.pk.map(([w,t])=>`<li><b>${esc(w)}:</b> ${esc(t)}</li>`).join('')}</ul></div></div>
+<div class="dg">${teamBlock(x.h,x.hr,true,x.bh,x.xh,x.ph,L)}${teamBlock(x.a,x.ar,false,x.ba,x.xa,x.pa,L)}</div>
+${x.pn?`<p class="note">${esc(x.pn)}</p>`:''}
+<p class="src">Fuentes: ${Object.entries(L).map(([k,u])=>`<a href="${u}">${esc(SN[k]||k)}</a>`).join(' · ')} · resultados: <a href="https://es.uefa.com/uefachampionsleague/news/02a8-21770946e8fd-0a24e3a0d63e-1000--partidos-y-resultados-por-equipos-de-la-fase-liga-de-la-c/">UEFA</a></p>
+</details>
+<a class="back" href="#cupon">Volver a las 18 apuestas</a></div></section>`}).join('');
+
+/* table */
+const today=new Set(M.flatMap(x=>[x.h,x.a]));
+document.getElementById('table').innerHTML='<thead><tr><th>Pos</th><th>Equipo</th><th>PJ</th><th>V</th><th>E</th><th>D</th><th>GF</th><th>GC</th><th>DG</th><th>Pts</th></tr></thead><tbody>'+T.map(r=>{const dg=r[6]-r[7];const z=r[0]<=8?'z1':r[0]<=24?'z2':'';return `<tr class="${z} ${today.has(r[1])?'today':''}"><td>${r[0]}</td><td class="t" style="text-align:left">${esc(r[1])}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td><td>${r[6]}</td><td>${r[7]}</td><td>${dg>0?'+':''}${dg}</td><td><b>${r[8]}</b></td></tr>`}).join('')+'</tbody>';
+}
+</script>
+</body>
+</html>
